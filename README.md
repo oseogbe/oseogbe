@@ -20,12 +20,12 @@
 <details open>
 <summary><h2>Projects</h2></summary>
 
-| | Project | Description | Tech Stack |
-| :-: | :-- | :-- | :-- |
-| <img src="assets/staylats.svg" width="36" alt="" /> | **[Staylats](https://staylats.com)** | A prop-tech platform for home owners, agents and tenants covering the full property workflow — listings, ads, inspections, bookings, guest messaging, revenue analytics and more — for both short-term stays and long-term rentals. | Node.js • React • TypeScript • MongoDB • Websockets • Redis • TailwindCSS • Docker • Nginx • Terraform • GitHub Actions • AWS VPC • AWS EC2 • AWS ECR • AWS S3 • AWS CloudFront • AWS CloudWatch • AWS SSM Parameter Store |
-| <img src="assets/afropro.png" width="36" alt="" /> | **[AfroPro](https://afropro.com)** | A marketplace connecting clients with multicultural event vendors and products, built to boost the visibility of Black and Brown entrepreneurs in the events industry. I manage the platform as a full-stack engineer. | Laravel • Vue.js • TypeScript • MySQL • Meta Pixel • Cloudflare • Jenkins |
-| <img src="assets/dearfabrics.png" width="36" alt="" /> | **[DearFabrics](https://dearfabrics.com)** | A fabrics and accessories e-commerce store with an admin back-office for managing products, orders, deliveries and campaigns, and for viewing sales and stock reports. | React • TypeScript • TailwindCSS • Supabase • Vercel • Higgsfield.ai |
-| <img src="assets/sariuspalmetum.png" width="36" alt="" /> | **[SariusPalmetum](https://sariuspalmetum.com)** | A botanical garden and hospitality platform for Abuja's SariusPalmetum, covering picnic and photography bookings with QR-coded digital tickets, a plant shop, dining and events. I built the full stack, including the admin back-office where the team manages their operations. | React • TypeScript • Supabase • PostgreSQL • Vite • Deno • TailwindCSS • Nginx |
+| Project | Description | Tech Stack |
+| :-- | :-- | :-- |
+| **[Staylats](https://staylats.com)** | A prop-tech platform for home owners, agents and tenants covering the full property workflow — listings, ads, inspections, bookings, guest messaging, revenue analytics and more — for both short-term stays and long-term rentals. | Node.js • React • TypeScript • MongoDB • Websockets • Redis • TailwindCSS • Docker • Nginx • Terraform • GitHub Actions • AWS VPC • AWS EC2 • AWS ECR • AWS S3 • AWS CloudFront • AWS CloudWatch • AWS SSM Parameter Store |
+| **[AfroPro](https://afropro.com)** | A marketplace connecting clients with multicultural event vendors and products, built to boost the visibility of Black and Brown entrepreneurs in the events industry. I manage the platform as a full-stack engineer. | Laravel • Vue.js • TypeScript • MySQL • Meta Pixel • Cloudflare • Jenkins |
+| **[DearFabrics](https://dearfabrics.com)** | A fabrics and accessories e-commerce store with an admin back-office for managing products, orders, deliveries and campaigns, and for viewing sales and stock reports. | React • TypeScript • TailwindCSS • Supabase • Vercel • Higgsfield.ai |
+| **[SariusPalmetum](https://sariuspalmetum.com)** | A botanical garden and hospitality platform for Abuja's SariusPalmetum, covering picnic and photography bookings with QR-coded digital tickets, a plant shop, dining and events. I built the full stack, including the admin back-office where the team manages their operations. | React • TypeScript • Supabase • PostgreSQL • Vite • Deno • TailwindCSS • Nginx |
 
 </details>
 
